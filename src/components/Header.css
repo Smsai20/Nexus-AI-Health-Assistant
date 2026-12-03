@@ -1,0 +1,69 @@
+
+.nexus-header {
+  width: 100%;
+  min-height: 75px;
+  padding: 12px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeF5;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #eeecff;
+  color: #725bd6;
+}
+
+.header-title h3 {
+  margin: 0;
+  color: #41416e;
+  font-size: 16px;
+}
+
+.header-title p {
+  margin: 4px 0 0;
+  color: #9291a5;
+  font-size: 12px;
+}
+
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #77758e;
+  font-size: 12px;
+}
+
+.online-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #35bd83;
+}
+
+.header-status svg {
+  color: #8974e8;
+}
+
+@media (max-width: 550px) {
+  .nexus-header {
+    padding: 12px 15px;
+  }
+
+  .header-status {
+    font-size: 10px;
+  }
+}

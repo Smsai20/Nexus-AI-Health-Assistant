@@ -1,0 +1,188 @@
+
+.sidebar {
+  width: 270px;
+  min-width: 270px;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 16px 90px;
+  background: #f0effa;
+  border-right: 1px solid #e9e7f4;
+  color: #33334c;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px 25px;
+  color: #725bd6;
+}
+
+.sidebar-logo h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #444477;
+}
+
+.new-chat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 30px;
+  border: none;
+  border-radius: 25px;
+  background: #dedcff;
+  color: #45418a;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.new-chat:hover {
+  background: #d1cefa;
+}
+
+.history-title {
+  padding: 0 10px;
+  margin-bottom: 12px;
+  color: #77758e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.conversation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #45445d;
+  transition: 0.2s;
+}
+
+.history-item:hover,
+.history-item.active {
+  background: #e5e3f6;
+}
+
+.history-chat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.history-chat span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.history-chat input {
+  width: 100%;
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid #a69af0;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #33334d;
+}
+
+.history-item button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #88869e;
+  cursor: pointer;
+}
+
+.history-item button:hover {
+  background: #d9d6f2;
+  color: #6655c5;
+}
+
+.history-item .delete-chat-btn:hover {
+  color: #e64f68;
+  background: #ffe6eb;
+}
+
+.empty-history {
+  padding: 12px;
+  color: #9998aa;
+  font-size: 12px;
+}
+
+.profile {
+  position: absolute;
+  bottom: 20px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #dfdced;
+}
+
+.profile-info {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.profile p {
+  margin-bottom: 5px;
+  color: #45445d;
+  font-size: 13px;
+}
+
+.profile small {
+  color: #88869e;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.logout-btn {
+  border: none;
+  background: transparent;
+  color: #725bd6;
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 8px;
+}
+
+.logout-btn:hover {
+  background: #dedcff;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+}

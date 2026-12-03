@@ -1,0 +1,313 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Google Sans", Arial, sans-serif;
+  background: #ffffff !important;
+  color: #292a35;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* =========================
+   MAIN APP LAYOUT
+========================= */
+
+.app {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  width: 270px;
+  min-width: 270px;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 16px 90px;
+  background: #f0effa;
+  border-right: 1px solid #e9e7f4;
+  color: #33334c;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  font-weight: 700;
+  padding: 5px 10px 25px;
+  color: #444477;
+}
+
+/* New Chat Button */
+
+.new-chat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 30px;
+  border: none;
+  border-radius: 25px;
+  background: #dedcff;
+  color: #45418a;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.new-chat:hover {
+  background: #d1cefa;
+  box-shadow: 0 4px 12px #8277c51a;
+}
+
+/* History */
+
+.history-title {
+  padding: 0 10px;
+  margin-bottom: 12px;
+  color: #77758e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.conversation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #45445d;
+  transition: 0.2s;
+}
+
+.history-item:hover {
+  background: #e5e3f6;
+}
+
+.history-chat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.history-chat span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.history-chat input {
+  width: 100%;
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid #b9b3ed;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #33334d;
+  font-size: 13px;
+}
+
+.history-chat input:focus {
+  border-color: #8065e9;
+  box-shadow: 0 0 0 3px #8065e91a;
+}
+
+/* Edit and Delete Buttons */
+
+.history-item button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #88869e;
+  cursor: pointer;
+}
+
+.history-item button:hover {
+  background: #d9d6f2;
+  color: #6655c5;
+}
+
+.delete-chat-btn:hover {
+  color: #e64f68 !important;
+  background: #ffe6eb !important;
+}
+
+/* Profile */
+
+.profile {
+  position: absolute;
+  bottom: 20px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  padding: 12px;
+  border-top: 1px solid #dfdced;
+}
+
+.profile p {
+  margin: 0 0 5px;
+  color: #45445d;
+  font-size: 13px;
+}
+
+.profile small {
+  color: #88869e;
+  font-size: 11px;
+}
+
+/* =========================
+   CHAT AREA
+========================= */
+
+.chat-area {
+  flex: 1;
+  min-width: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+}
+
+/* Header */
+
+.chat-area header {
+  height: 70px;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeF5;
+  color: #34344f;
+}
+
+.chat-area header h1,
+.chat-area header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.online {
+  color: #269b70;
+  font-size: 13px;
+}
+
+/* Chat Input Area */
+
+.input-area {
+  width: 100%;
+  padding: 12px 7% 8px;
+  background: #ffffff;
+}
+
+/* Footer */
+
+.footer {
+  padding: 8px 15px 12px;
+  text-align: center;
+  color: #9998a9;
+  font-size: 11px;
+  background: #ffffff;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+.conversation-list::-webkit-scrollbar,
+.chat-window::-webkit-scrollbar {
+  width: 6px;
+}
+
+.conversation-list::-webkit-scrollbar-thumb,
+.chat-window::-webkit-scrollbar-thumb {
+  background: #d8d6e8;
+  border-radius: 10px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .chat-area header {
+    padding: 0 15px;
+  }
+
+  .input-area {
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 175px;
+    min-width: 175px;
+  }
+
+  .sidebar h2 {
+    font-size: 18px;
+  }
+
+  .history-chat span {
+    font-size: 11px;
+  }
+
+  .chat-area header {
+    height: 60px;
+    min-height: 60px;
+  }
+}
